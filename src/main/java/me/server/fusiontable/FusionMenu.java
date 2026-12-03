@@ -61,7 +61,7 @@ public final class FusionMenu extends GenericContainerScreenHandler {
         inv.setStack(1, Menus.icon(Items.PURPLE_STAINED_GLASS_PANE, "Base weapon", Formatting.LIGHT_PURPLE,
                 "Keeps its identity.", "Place it in the slot below."));
         inv.setStack(3, Menus.icon(Items.RED_STAINED_GLASS_PANE, "Sacrifice weapon", Formatting.RED,
-                "Donates enchants, is consumed.", "Must be the same weapon type."));
+                "Donates enchants, is consumed.", "Can be a different weapon type."));
         inv.setStack(GUIDE, Menus.icon(Items.BOOK, "Guide", Formatting.AQUA, "Rules, enchant list, limits", "and the table recipe."));
         inv.setStack(BASE, ItemStack.EMPTY);
         inv.setStack(SAC, ItemStack.EMPTY);

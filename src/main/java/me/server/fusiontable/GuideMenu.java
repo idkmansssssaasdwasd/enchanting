@@ -114,7 +114,7 @@ public final class GuideMenu extends GenericContainerScreenHandler {
         put(11, Items.ENCHANTING_TABLE, "1. Place the table", Formatting.GREEN,
                 "Place your Fusion Table and", "right-click it.", "Sneak + item in hand places blocks.");
         put(13, Items.DIAMOND_SWORD, "2. Insert weapons", Formatting.GREEN,
-                "Left slot: base weapon (kept)", "Right slot: sacrifice (consumed)", "Both must be the same type.");
+                "Left slot: base weapon (kept)", "Right slot: sacrifice (consumed)", "Any weapon type can be mixed.");
         put(15, Items.EMERALD, "3. Pay and fuse", Formatting.GREEN,
                 "Check the preview, then press", "the emerald. It costs XP and a", "catalyst item.");
         put(29, Items.EXPERIENCE_BOTTLE, "Combining levels", Formatting.YELLOW,

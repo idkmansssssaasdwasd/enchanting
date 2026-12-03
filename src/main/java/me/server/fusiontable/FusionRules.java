@@ -61,7 +61,7 @@ public final class FusionRules {
         String classA = weaponClass(a);
         String classB = weaponClass(b);
         if (classA == null || classB == null) return Outcome.fail("Weapons only (no armor or tools).");
-        if (!classA.equals(classB)) return Outcome.fail("Both weapons must be the same type.");
+        if (!cfg.allowDifferentWeaponTypes && !classA.equals(classB)) return Outcome.fail("Both weapons must be the same type.");
         if (a.getCount() != 1 || b.getCount() != 1) return Outcome.fail("One weapon per slot.");
 
         int newCount = Math.max(fusions(a), fusions(b)) + 1;
@@ -87,7 +87,7 @@ public final class FusionRules {
 
             Integer cap = cfg.capFor(id, classA);
             if (cap == null) continue;
-            if (!e.value().isSupportedItem(a) && !cfg.isExtra(classA, id)) continue;
+            if (!cfg.anyEnchantOnAnyWeapon && !e.value().isSupportedItem(a) && !cfg.isExtra(classA, id)) continue;
 
             boolean conflict = false;
             for (var other : entries.entrySet()) {

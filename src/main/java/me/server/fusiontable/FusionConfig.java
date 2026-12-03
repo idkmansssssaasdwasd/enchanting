@@ -29,6 +29,10 @@ public final class FusionConfig {
     public String stabilizer = "minecraft:echo_shard";
     public int stabilizerAmount = 1;
     public double stabilizerFailMultiplier = 0.3;
+    /** true = any weapon may be fused with any other weapon (e.g. mace + trident). */
+    public boolean allowDifferentWeaponTypes = true;
+    /** true = any fusable enchant may be put on any weapon (e.g. Channeling on a mace). */
+    public boolean anyEnchantOnAnyWeapon = true;
     public boolean particles = true;
     public boolean broadcastLegendary = true;
     public List<String> disabledWorlds = new ArrayList<>();
