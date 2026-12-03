@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fusiontable",
+  "version": "${version}",
+  "name": "Fusion Table",
+  "description": "Craftable Fusion Table that fuses weapon enchantments, with caps and nerfs. Server-side: vanilla clients can join.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["me.server.fusiontable.FusionTableMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
