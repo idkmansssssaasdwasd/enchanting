@@ -118,7 +118,7 @@ public final class FusionTableMod implements ModInitializer {
     public static boolean isTableItem(ItemStack stack) {
         if (stack.isEmpty() || !stack.isOf(Items.ENCHANTING_TABLE)) return false;
         NbtComponent nbt = stack.get(DataComponentTypes.CUSTOM_DATA);
-        return nbt != null && nbt.contains("fusion_table");
+        return nbt != null && nbt.copyNbt().contains("fusion_table");
     }
 
     /** Same stack the crafting recipe produces. */
